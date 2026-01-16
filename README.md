@@ -15,5 +15,6 @@ For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 
-## Check if git is alright from mambahuang ss
-# version control test from lisanieh
+## liscense
+
+This project utilizes a proprietary TTS/STT engine provided by Mi2S. Due to licensing restrictions, the core library and access tokens are excluded from this repository. However, the integration logic can be found in `STT.py` and `TTS.py`
